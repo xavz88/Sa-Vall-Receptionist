@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/parentLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#51656F">
+
+    <ImageView
+        android:id="@+id/saVall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Image from assets"
+        android:layout_gravity="center"
+        android:layout_marginTop="0dp" />
+
+    <TextView
+        android:id="@+id/headerTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dear guest, you have all these rooms for you: \n"
+        android:textSize="26sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:textColor="#FFFFFF" />
+
+
+    <LinearLayout
+        android:id="@+id/roomButtonContainer"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#51656F"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"/>
+
+
+</LinearLayout>
